@@ -10,16 +10,26 @@
 
 ## 설치
 
+### 방법 1: 전용 설치 스크립트
+
 ```bash
 npx github:yo7okkb/mock-exam
 ```
 
-`~/.claude/skills/mock-exam` 에 설치됩니다.
+`~/.claude/skills/mock-exam` 에 설치됩니다 (모든 프로젝트에서 사용).
 
 | 옵션 | 뜻 |
 |---|---|
 | `--project` | 지금 폴더의 `.claude/skills/mock-exam` 에 설치 (그 프로젝트에서만 사용) |
 | `--force` | 이미 있으면 덮어쓰기 (기존 폴더는 `.claude/skills-backup/` 으로 백업) |
+
+### 방법 2: [skills CLI](https://github.com/vercel-labs/skills) (Vercel)
+
+```bash
+npx skills add yo7okkb/mock-exam -g -a claude-code
+```
+
+`-g` 를 빼면 지금 프로젝트(`.claude/skills/`)에만 설치됩니다. Claude Code 말고 다른 에이전트에도 설치할 수 있지만, PDF 만들기는 아래 필요한 것이 있어야 돌아갑니다.
 
 설치 후 Claude Code를 새로 열고 이렇게 말하면 됩니다.
 
