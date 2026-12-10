@@ -1,0 +1,29 @@
+{
+  "name": "mock-exam-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill: 고등학교 내신 대비 실전 모의고사(문제지 + 정답및해설 PDF)를 학교 시험지 모양으로 만든다",
+  "license": "MIT",
+  "bin": {
+    "mock-exam-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "mock-exam",
+    "모의고사",
+    "내신"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yo7okkb/mock-exam.git"
+  }
+}
